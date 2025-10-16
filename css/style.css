@@ -1,0 +1,371 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+h1, h2, h3, h4 {
+    margin: 0;
+}
+
+.container {
+    max-width: 1024px;
+    padding: 0 60px;
+    margin: 0 auto; 
+    width: 100%;
+    position: relative;
+}
+
+.head_wrap {
+    background: #CBECFF;
+    padding-top: 22px;
+    padding-bottom: 40px;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.head > div {
+    flex: 1;
+}
+
+.head_desc_logo {
+    margin-top: 60px;
+    font-size: 64px;
+    font-weight: 700;
+}
+
+.head_desc_logo_left {
+    color: #29374E;
+}
+
+.blue {
+    color: #0962E8;
+}
+
+.head_desc_logo_right {
+    color: #0962E8;
+    background: #FFF;
+    padding: 8px 16px;
+    border-radius: 20px;
+}
+
+.head_desc_text {
+    margin-top: 20px;
+    font-size: 22px;
+    max-width: 380px;
+    color: #29374E;
+}
+
+.button {
+    display: inline-block;
+    background: #0962E8;
+    padding: 16px 40px;
+    border-radius: 12px;
+    color: #FFF;
+    font-size: 18px;
+}
+
+.head_desc_button {
+    margin-top: 40px;
+}
+
+.head_image img {
+    margin-right: -65px;
+}
+
+.top_lang {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 10px;
+}
+
+.top_lang_item {
+    font-size: 14px;
+    border-radius: 12px;
+    padding: 5px;
+    margin-left: 10px;
+    color: #29374E;
+}
+
+.top_lang_item.active {
+    background: #FFF;
+    color: #0962E8;
+}
+
+.head_blocks {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    position: absolute;
+    bottom: -70px;
+    padding-right: 60px;
+}
+
+.head_blocks_item {
+    background: #FFF;
+    color: #29374E;
+    border-radius: 20px;
+    padding: 20px 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    box-shadow: 6px 4px 12px 0px rgba(0, 0, 0, 0.05);
+}
+
+.head_blocks_item_icon {
+    background: #EFF9FF;
+    padding: 6px;
+    border-radius: 50%;
+}
+
+.head_blocks_item_icon .icon {
+    font-size: 20px;
+    color: #0962E8;
+}
+
+.content {
+    padding-bottom: 100px;
+}
+
+.products_title {
+    font-size: 38px;
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    color: #29374E;
+}
+
+.products_blocks {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.products_blocks_item {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    background: #E9F6FF;
+    border-radius: 30px;
+    padding: 35px 20px;
+    max-height: 330px;
+    overflow: hidden;
+}
+
+.products_blocks_item_desc {
+    padding-right: 25px;
+    font-size: 14px;
+}
+
+.products_blocks_item_desc .title {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.products_blocks_item_img img {
+    max-width: 100%;
+    box-shadow: 8px -8px 16px 0px rgba(0, 0, 0, 0.06);
+    border-radius: 20px;
+}
+
+.advantages {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 100px;
+}
+
+.advantages_title {
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: #29374E;
+}
+
+.advantages_full {
+    font-size: 14px;
+    margin-bottom: 40px;
+    color: #29374E;
+}
+
+.advantages_blocks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.advantages_blocks_item {
+    padding: 14px 12px;
+}
+
+.advantages_blocks_item_icon {
+    background: #EFF9FF;
+    padding: 4px;
+    border-radius: 50%;
+    font-size: 32px;
+    display: inline-block;
+    color: #0962E8;
+}
+
+.advantages_blocks_item_desc {
+    color: #29374E;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+@media (max-width: 640px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .head_wrap {
+        padding-bottom: 30px;
+    }
+
+    .head_desc_text {
+        font-size: 16px;
+    }
+
+    .head_desc_logo {
+        font-size: 48px;
+        margin-top: 10px;
+    }
+
+    .head {
+        flex-direction: column;
+    }
+
+    .head_image_block {
+        order: 1;
+    }
+
+    .head_desc_block {
+        order: 2;
+    }
+
+    .head_image {
+        margin-left: -20px;
+    }
+
+    .head_image img {
+        margin: auto;
+        max-width: 100%;
+    }
+
+    .button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .head_desc_button {
+        margin-top: 10;
+    }
+
+    .head_blocks {
+        grid-template-columns: repeat(2, 1fr);
+        position: inherit;
+        padding: 0;
+        bottom: unset;
+        margin-top: 25px;
+        gap: 20px 15px;
+    }
+
+    .head_blocks_item {
+        flex-direction: column;
+        padding: 20px 18px;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        font-size: 14px;
+    }
+
+    .head_blocks_item_desc {
+        order: 2;
+        margin-top: 10px;
+    }
+
+    .head_blocks_item_icon {
+        order: 1;
+        margin-top: -30px;
+        padding: 8px;
+    }
+
+    .head_blocks_item_icon .icon {
+        font-size: 24px;
+    }
+
+    .products_blocks {
+        grid-template-columns: 1fr;
+    }
+
+    .products_blocks_item {
+        max-height: 250px;
+        color: #29374E;
+    }
+
+    .products_title {
+        font-size: 24px;
+        font-weight: 600;
+        text-align: center;
+        margin-top: 40px;
+        margin-bottom: 20px;
+        color: #29374E;
+    }
+
+    .advantages {
+        grid-template-columns: 1fr;
+        margin-top: 40px;
+    }
+
+    .advantages_blocks {
+        margin-top: 30px;
+        gap: 20px;
+    }
+
+    .advantages_blocks_item {
+        box-shadow: 6px 4px 12px 0px rgba(0, 0, 0, 0.05);
+        border-radius: 20px;
+    }
+
+    .advantages_blocks_item_icon {
+        margin-top: -20px;
+    }
+
+    .advantages_title {
+        font-size: 24px;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .advantages_full {
+        margin-bottom: 15px;
+        text-align: center;
+    }
+}
+
+@media (min-width: 640px) and (max-width: 960px) {
+    .head_image img {
+        margin-right: -65px;
+
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .head_blocks {
+        grid-template-columns: repeat(2, 1fr);
+        position: unset;
+        margin-top: 20px;
+    }
+}
